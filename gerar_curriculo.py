@@ -45,9 +45,9 @@ dados_curriculo = {
         {
             
             "cargo": "Residente em IA",
-            "empresa": "Instituto de pesquisa Elborado & UnB",
+            "empresa": "Instituto de pesquisa Eldorado & UnB",
             "periodo": "Jun-Dez",
-            "descricao": "Desenvolvimento end-to-end de aplicações web e APIs. Fluxos para agentes de IA e uso de Codex para engenharia de prompt, otimização e revisão de código.  "
+            "descricao": "Desenvolvimento em Inteligência Artificial, Machine Learning e Análise de Dados."
         }
 
     ],
