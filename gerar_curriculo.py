@@ -28,16 +28,8 @@ dados_curriculo = {
 
             "cargo": "Estagiária de Tecnologia da Informação",
             "empresa": "AGU - Advocacia-Geral da União",
-            "periodo": "- Presente",
+            "periodo": "Jun-Dez",
             "descricao": "Integração com a equipe de sistemas em desenvolvimento, atuando na sustentabilidade e evolução dos ecossistemas."
-
-        },
-
-        {
-            "cargo": "Residente em IA",
-            "empresa": "Instituto de pesquisa Eldorado & UnB",
-            "periodo": "- Presente",
-            "descricao": "Desenvolvimento em  Inteligência Artificial, Machine Learning e Análise de Dados."
 
         },
 
@@ -50,6 +42,13 @@ dados_curriculo = {
 
         },
 
+        {
+            
+            "cargo": "Residente em IA",
+            "empresa": "Instituto de pesquisa Elborado & UnB",
+            "periodo": "Jun-Dez",
+            "descricao": "Desenvolvimento  "
+        }
 
     ],
 
@@ -85,7 +84,7 @@ dados_curriculo = {
 
             "curso": "Bacharelado em Engenharia de Software (4º semestre)",
             "instituicao": "Faculdade Projeção",
-            "periodo": "Em curso (2028)"
+            "periodo": "Em curso (Dez-2028)"
 
         }
 
@@ -115,15 +114,8 @@ dados_curriculo = {
 
         {
 
-            "nome": "Técnico em Inteligência Artificial (1200h)",
-            "detalhes": "SENAC - Serviço Nacional de Aprendizagem Comercial (Em andamento)"
-
-        },
-
-        {
-
-            "nome": "Programador Full Stack (640h)",
-            "detalhes": "SENAI - Serviço Nacional de Aprendizagem Industrial (Em andamento)"
+            "nome": "Analista de Sistemas de Automação (200h)",
+            "detalhes": "SENAI - Serviço Nacional de Aprendizagem Industrial"
 
         },
 
