@@ -47,7 +47,7 @@ dados_curriculo = {
             "cargo": "Residente em IA",
             "empresa": "Instituto de pesquisa Elborado & UnB",
             "periodo": "Jun-Dez",
-            "descricao": "Desenvolvimento  "
+            "descricao": "Desenvolvimento end-to-end de aplicações web e APIs. Fluxos para agentes de IA e uso de Codex para engenharia de prompt, otimização e revisão de código.  "
         }
 
     ],
@@ -67,7 +67,7 @@ dados_curriculo = {
 
         "Python, noções em Java, noções em JavaScript",
         "FastAPI, Django REST framework (DRF)",
-        "SQL, PostgreSQL, GIT e GitHub"
+        "Excel, SQL, PostgreSQL, Power BI, GIT e GitHub"
 
     ],
 
